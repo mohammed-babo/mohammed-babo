@@ -13,7 +13,7 @@ I like building real systems for real people, and making sure only the right peo
 - Secure web apps backed by a real database
 
 #### 🛠️ Current project
-**[Angels Store System](https://github.com/medot-00/angels-store)**: a stock, sales and accounts system for a clothing store.
+**[Angels Store System](https://github.com/mohammed-babo/angels-store)**: a stock, sales and accounts system for a clothing store.
 Built for my own shop: role-based access for each staff role, row-level security in the database, and printed invoices. Work in progress.
 
 #### 🧰 Tools
